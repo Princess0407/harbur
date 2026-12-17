@@ -1,6 +1,6 @@
 # Harbur: Code collaboration with your own Google Drive storage
 
-Publish and share project files, track issues, review changes and collaborate from your browser. Harbur is an open source, self-hostable alternative for small teams and personal projects that prefer simple folder uploads and downloads to Git's branch and rebase workflow.
+Publish and share project files, track issues, review changes and collaborate from your browser. Harbur is a self-hostable project and source code collaboration platform for small teams, students and personal projects that prefer simple folder uploads and downloads to Git's branch and rebase workflow. It uses your own Google Drive for project storage instead of relying on a separate repository database.
 
 [Explore Harbur](https://harbur.vercel.app/repo/rb/harbur) · [Report an issue](https://github.com/everhush/harbur/issues) · [Community](https://discord.gg/5HkAwUjNR)
 
@@ -13,6 +13,12 @@ Publish and share project files, track issues, review changes and collaborate fr
 - Open issues and pull requests, discuss changes, review file differences and merge approved revisions.
 - Keep prior repository snapshots available and manage public or private access.
 - Store durable project data in an owner-controlled Google Drive with optional backup mirroring.
+
+## Use cases
+
+- Share source code and project documentation without requiring collaborators to learn Git commands.
+- Review coursework, team projects or small software releases as complete downloadable snapshots.
+- Host project files, issues and change proposals using owner-controlled cloud storage.
 
 ## Why Harbur?
 
