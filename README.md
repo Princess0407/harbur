@@ -2,7 +2,7 @@
 
 Publish and share project files, track issues, review changes and collaborate from your browser. Harbur is a self-hostable project and source code collaboration platform for small teams, students and personal projects that prefer simple folder uploads and downloads to Git's branch and rebase workflow. It uses your own Google Drive for project storage instead of relying on a separate repository database.
 
-[Explore Harbur](https://harbur.vercel.app/repo/rb/harbur) · [Report an issue](https://github.com/everhush/harbur/issues) · [Community](https://discord.gg/5HkAwUjNR)
+[Explore Harbur](https://harbur.vercel.app/repo/rb/harbur) · [Report an issue](https://github.com/everhush/harbur/issues) · [Community](https://discord.gg/5HkAwUjNR) · [AI usage policy](https://everhush.org/ai-policy)
 
 ![Harbur collaboration workspace showing repository browsing, issues and pull requests](assets/showcase-grid.png)
 
